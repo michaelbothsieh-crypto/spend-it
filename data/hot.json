@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:22:21.233Z",
+ "updated": "2026-12-04T10:57:17.187Z",
  "items": [
   {
    "src": "PTT 省錢板",
@@ -35,13 +35,13 @@
    "src": "PTT 省錢板",
    "title": "[情報] 分眾 PCHOME 100P",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796017413.A.933.html",
-   "heat": 96
+   "heat": 97
   },
   {
    "src": "PTT 省錢板",
    "title": "[情報] 台新點1點 Richart Life 信貸專區 口貸多1點",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796095959.A.2F3.html",
-   "heat": 89
+   "heat": 91
   },
   {
    "src": "PTT 省錢板",
@@ -56,6 +56,12 @@
    "heat": 75
   },
   {
+   "src": "PTT 3C板",
+   "title": "[情報] 酷態科 10 ultra當機持續輸出20V召回退",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796222112.A.E20.html",
+   "heat": 69
+  },
+  {
    "src": "PTT 省錢板",
    "title": "[情報] 熊貓pro專屬 必勝客個人披薩",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796098270.A.AC7.html",
@@ -63,33 +69,27 @@
   },
   {
    "src": "PTT 3C板",
-   "title": "[新聞] 蘋果iPhone Air 2傳維持單喇叭，音效規格落後競爭對手",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796093627.A.FA8.html",
+   "title": "[討論] S23U還能再戰到2028嗎？",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796183339.A.A6D.html",
    "heat": 65
   },
   {
    "src": "PTT 3C板",
-   "title": "[討論] S23U還能再戰到2028嗎？",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796183339.A.A6D.html",
-   "heat": 63
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[情報] 酷態科 10 ultra當機持續輸出20V召回退",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796222112.A.E20.html",
-   "heat": 62
+   "title": "[新聞] 蘋果iPhone Air 2傳維持單喇叭，音效規格落後競爭對手",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796093627.A.FA8.html",
+   "heat": 64
   },
   {
    "src": "PTT 省錢板",
-   "title": "[情報] Coco 都可_12月珍奶$39 &amp; 芒綠$29",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796202737.A.CD0.html",
+   "title": "Re: [情報] 樂天旅遊 日本訂房 每單都折1200元",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795772556.A.DD8.html",
    "heat": 58
   },
   {
    "src": "PTT 3C板",
    "title": "[新聞] 擠牙膏再創新高度 iPhone 18採用6顆1.5GB晶片湊出9GB記憶體",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1796126016.A.3DC.html",
-   "heat": 43
+   "heat": 44
   },
   {
    "src": "PTT 3C板",
@@ -101,7 +101,7 @@
    "src": "PTT 3C板",
    "title": "[討論] 各家5G SA開台現況",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1796189304.A.846.html",
-   "heat": 35
+   "heat": 39
   },
   {
    "src": "PTT 網購板",
@@ -119,13 +119,19 @@
    "src": "PTT 3C板",
    "title": "[問題] 電視盒子請益",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1796050376.A.EF7.html",
-   "heat": 27
+   "heat": 28
   },
   {
    "src": "PTT 3C板",
    "title": "[問題] 中階平價機種推薦（更新）",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1796188355.A.330.html",
-   "heat": 25
+   "heat": 26
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[新聞] iPhone Duo 第三週銷量反超三星摺疊機",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796264193.A.C11.html",
+   "heat": 26
   },
   {
    "src": "PTT 網購板",
@@ -137,12 +143,6 @@
    "src": "PTT 網購板",
    "title": "[問題] 淘寶買去牙結石沖牙器算醫療器材嗎？",
    "url": "https://www.ptt.cc/bbs/e-shopping/M.1789881425.A.C3F.html",
-   "heat": 24
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[新聞] Telegram創辦人示警iPhone遭大規模駭侵！",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1795962408.A.535.html",
    "heat": 24
   },
   {
