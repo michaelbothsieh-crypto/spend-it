@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:00:54.784Z",
+ "updated": "2026-12-07T03:03:22.836Z",
  "items": [
   {
    "src": "PTT 省錢板",
@@ -20,12 +20,6 @@
    "heat": 99
   },
   {
-   "src": "PTT 3C板",
-   "title": "[情報] 中華 台哥大 遠傳 發布新聞稿 5G SA",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796037876.A.297.html",
-   "heat": 99
-  },
-  {
    "src": "PTT 省錢板",
    "title": "[情報] 台灣小米 Xiaomi18 Pro Max 早鳥44999起",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795552061.A.2DA.html",
@@ -35,7 +29,7 @@
    "src": "PTT 省錢板",
    "title": "[情報] 分眾 PCHOME 100P",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796017413.A.933.html",
-   "heat": 96
+   "heat": 97
   },
   {
    "src": "PTT 省錢板",
@@ -56,16 +50,16 @@
    "heat": 77
   },
   {
+   "src": "PTT 3C板",
+   "title": "[情報] 酷態科 10 ultra當機持續輸出20V召回退",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796222112.A.E20.html",
+   "heat": 77
+  },
+  {
    "src": "PTT 省錢板",
    "title": "[情報]Line逛逛領卷買美式咖啡$9",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795493188.A.586.html",
    "heat": 75
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[情報] 酷態科 10 ultra當機持續輸出20V召回退",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796222112.A.E20.html",
-   "heat": 73
   },
   {
    "src": "PTT 省錢板",
@@ -83,7 +77,13 @@
    "src": "PTT 3C板",
    "title": "[新聞] 蘋果iPhone Air 2傳維持單喇叭，音效規格落後競爭對手",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1796093627.A.FA8.html",
-   "heat": 64
+   "heat": 65
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[新聞] 三星Galaxy S27全系列售價曝光！Ultra",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796474048.A.199.html",
+   "heat": 63
   },
   {
    "src": "PTT 3C板",
@@ -98,28 +98,16 @@
    "heat": 43
   },
   {
-   "src": "PTT 3C板",
-   "title": "[討論] 大家會用裸機嗎？",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796048046.A.5E8.html",
-   "heat": 41
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[新聞] 三星Galaxy S27全系列售價曝光！Ultra",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796474048.A.199.html",
-   "heat": 37
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "Re: [新聞] 手機漲價兩樣情！Android 用戶乾脆不買、",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1795839579.A.1A7.html",
-   "heat": 36
-  },
-  {
    "src": "PTT 網購板",
    "title": "[心得] 2026喜憨兒中秋禮盒開箱",
    "url": "https://www.ptt.cc/bbs/e-shopping/M.1788243811.A.6A3.html",
    "heat": 33
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "Re: [新聞] 三星Galaxy S27全系列售價曝光！Ultr",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796509940.A.BE9.html",
+   "heat": 31
   },
   {
    "src": "PTT 網購板",
@@ -132,6 +120,18 @@
    "title": "[問題] 中階平價機種推薦（更新）",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1796188355.A.330.html",
    "heat": 28
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[新聞] iPhone Duo 第三週銷量反超三星摺疊機",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796264193.A.C11.html",
+   "heat": 28
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[新聞] iPhone出貨量下滑反而更賺？蘋果拿下全球手機一半營收",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796479363.A.255.html",
+   "heat": 25
   },
   {
    "src": "PTT 網購板",
