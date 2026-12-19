@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-18T01:16:39.874Z",
+ "updated": "2026-12-19T01:03:03.428Z",
  "items": [
   {
    "src": "PTT 省錢板",
    "title": "[情報] 「限量15萬杯免費中熱拿」愛．Sharing聖",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797471631.A.505.html",
+   "heat": 100
+  },
+  {
+   "src": "PTT 省錢板",
+   "title": "[情報] 蝦皮開寶箱 5蝦幣",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797529431.A.B98.html",
    "heat": 100
   },
   {
@@ -15,9 +21,9 @@
   },
   {
    "src": "PTT 3C板",
-   "title": "[問題] 三星S23紅線，要維修還是買S26、蘋果",
+   "title": "[問題] 三星S23紅線，還是買S25、26Ultra、蘋果",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1797220365.A.9F1.html",
-   "heat": 83
+   "heat": 84
   },
   {
    "src": "PTT 省錢板",
@@ -38,6 +44,12 @@
    "heat": 67
   },
   {
+   "src": "PTT 3C板",
+   "title": "[新聞] 三星S28系列將全系採用Exynos晶片 不再按",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797410495.A.0D9.html",
+   "heat": 64
+  },
+  {
    "src": "PTT 省錢板",
    "title": "[情報] iCloud+訂閱者免費擁有Apple TV、Apple A",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797298401.A.830.html",
@@ -51,18 +63,6 @@
   },
   {
    "src": "PTT 3C板",
-   "title": "[新聞] 三星S28系列將全系採用Exynos晶片 不再按",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797410495.A.0D9.html",
-   "heat": 60
-  },
-  {
-   "src": "PTT 省錢板",
-   "title": "[情報] 蝦皮開寶箱 5蝦幣",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797529431.A.B98.html",
-   "heat": 58
-  },
-  {
-   "src": "PTT 3C板",
    "title": "[新聞] 三星也有「動態島」！傳Galaxy S27跟進",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1796822987.A.83B.html",
    "heat": 54
@@ -71,7 +71,7 @@
    "src": "PTT 省錢板",
    "title": "[情報] 玉山全家ATM跨提存4次送20",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797175422.A.C38.html",
-   "heat": 49
+   "heat": 52
   },
   {
    "src": "PTT 省錢板",
@@ -89,7 +89,7 @@
    "src": "PTT 3C板",
    "title": "[問題] 台哥大打來洗台星188的約?",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1796991379.A.676.html",
-   "heat": 43
+   "heat": 44
   },
   {
    "src": "PTT 3C板",
@@ -117,8 +117,8 @@
   },
   {
    "src": "PTT 3C板",
-   "title": "[討論] 安卓黨銳評i18PM 台灣CP值最高的2nm旗艦?",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797158263.A.187.html",
+   "title": "[討論] 養月租型門號沒有用來打電話還有什麼用途",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797466042.A.F11.html",
    "heat": 20
   },
   {
