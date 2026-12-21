@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:32:57.380Z",
+ "updated": "2026-12-21T00:57:31.078Z",
  "items": [
   {
    "src": "PTT 省錢板",
@@ -29,19 +29,19 @@
    "src": "PTT 省錢板",
    "title": "[情報] 壽山動物園 扮老虎免費入園",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797610211.A.895.html",
-   "heat": 78
+   "heat": 83
+  },
+  {
+   "src": "PTT 省錢板",
+   "title": "[情報] 2026年全台捐血贈品",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1767366026.A.B74.html",
+   "heat": 73
   },
   {
    "src": "PTT 省錢板",
    "title": "[情報] （額滿） 台新點1點 16號會員日",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797350409.A.906.html",
    "heat": 73
-  },
-  {
-   "src": "PTT 省錢板",
-   "title": "[情報] 2026年全台捐血贈品",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1767366026.A.B74.html",
-   "heat": 72
   },
   {
    "src": "PTT 省錢板",
@@ -53,7 +53,7 @@
    "src": "PTT 3C板",
    "title": "[新聞] 三星S28系列將全系採用Exynos晶片 不再按",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1797410495.A.0D9.html",
-   "heat": 64
+   "heat": 67
   },
   {
    "src": "PTT 省錢板",
@@ -68,6 +68,12 @@
    "heat": 52
   },
   {
+   "src": "PTT 3C板",
+   "title": "[新聞] 新機還沒上市就傳「被賜死」！超薄iPhone",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797054333.A.96C.html",
+   "heat": 47
+  },
+  {
    "src": "PTT 省錢板",
    "title": "[情報] GoShare 騎乘金25",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797415540.A.3F5.html",
@@ -75,15 +81,15 @@
   },
   {
    "src": "PTT 3C板",
-   "title": "[新聞] 新機還沒上市就傳「被賜死」！超薄iPhone",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797054333.A.96C.html",
-   "heat": 46
+   "title": "[新聞] Sony Xperia 1 VII 用滿一年集體斷電及無限重啟：過保索你 $",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796999749.A.65B.html",
+   "heat": 37
   },
   {
    "src": "PTT 3C板",
-   "title": "[新聞] Sony Xperia 1 VII 用滿一年集體斷電及無限重啟：過保索你 $",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796999749.A.65B.html",
-   "heat": 35
+   "title": "[討論] 亞太11",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797638932.A.9A8.html",
+   "heat": 30
   },
   {
    "src": "PTT 3C板",
@@ -110,6 +116,18 @@
    "heat": 27
   },
   {
+   "src": "PTT 3C板",
+   "title": "[心得] Oppo Find X10 PM實拍分享",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797558888.A.ACF.html",
+   "heat": 26
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[心得] 三星 Fold8 重度使用心得",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797745432.A.2B1.html",
+   "heat": 25
+  },
+  {
    "src": "PTT 網購板",
    "title": "[問題] 拼多多台灣49免運是否取消了",
    "url": "https://www.ptt.cc/bbs/e-shopping/M.1789525516.A.73C.html",
@@ -128,24 +146,6 @@
    "heat": 23
   },
   {
-   "src": "PTT 3C板",
-   "title": "[討論] 亞太11",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797638932.A.9A8.html",
-   "heat": 23
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[討論] 養月租型門號沒有用來打電話還有什麼用途",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797466042.A.F11.html",
-   "heat": 21
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[心得] Oppo Find X10 PM實拍分享",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797558888.A.ACF.html",
-   "heat": 21
-  },
-  {
    "src": "PTT 網購板",
    "title": "[閒聊] 網紅團購是不是越來越少了",
    "url": "https://www.ptt.cc/bbs/e-shopping/M.1793643349.A.464.html",
@@ -159,14 +159,14 @@
   },
   {
    "src": "PTT 網購板",
-   "title": "Re: [閒聊] 不推日本轉運樂一番",
-   "url": "https://www.ptt.cc/bbs/e-shopping/M.1794400836.A.C5D.html",
-   "heat": 13
+   "title": "[挑選] 雙12想入手電動刮鬍刀這兩支怎麼選？",
+   "url": "https://www.ptt.cc/bbs/e-shopping/M.1796364638.A.7BC.html",
+   "heat": 14
   },
   {
    "src": "PTT 網購板",
-   "title": "[挑選] 雙12想入手電動刮鬍刀這兩支怎麼選？",
-   "url": "https://www.ptt.cc/bbs/e-shopping/M.1796364638.A.7BC.html",
+   "title": "Re: [閒聊] 不推日本轉運樂一番",
+   "url": "https://www.ptt.cc/bbs/e-shopping/M.1794400836.A.C5D.html",
    "heat": 13
   },
   {
