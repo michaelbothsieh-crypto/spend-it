@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:57:31.078Z",
+ "updated": "2026-12-22T03:04:58.915Z",
  "items": [
   {
    "src": "PTT 省錢板",
@@ -20,16 +20,16 @@
    "heat": 100
   },
   {
-   "src": "PTT 3C板",
-   "title": "[問題] 三星S23紅線，還是買S25、26Ultra、蘋果",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797220365.A.9F1.html",
-   "heat": 84
-  },
-  {
    "src": "PTT 省錢板",
    "title": "[情報] 壽山動物園 扮老虎免費入園",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797610211.A.895.html",
-   "heat": 83
+   "heat": 85
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[問題] 三星S23紅線，還是買S25、26Ultra、蘋果",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797220365.A.9F1.html",
+   "heat": 85
   },
   {
    "src": "PTT 省錢板",
@@ -44,15 +44,15 @@
    "heat": 73
   },
   {
-   "src": "PTT 省錢板",
-   "title": "[討論] 有人成功使用蝦皮1.2折券結帳嗎？",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797074289.A.3BA.html",
-   "heat": 67
-  },
-  {
    "src": "PTT 3C板",
    "title": "[新聞] 三星S28系列將全系採用Exynos晶片 不再按",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1797410495.A.0D9.html",
+   "heat": 71
+  },
+  {
+   "src": "PTT 省錢板",
+   "title": "[討論] 有人成功使用蝦皮1.2折券結帳嗎？",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797074289.A.3BA.html",
    "heat": 67
   },
   {
@@ -60,6 +60,12 @@
    "title": "[情報] iCloud+訂閱者免費擁有Apple TV、Apple A",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797298401.A.830.html",
    "heat": 63
+  },
+  {
+   "src": "PTT 省錢板",
+   "title": "[情報] 蝦皮今天簽到加送5蝦幣",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797784995.A.7F6.html",
+   "heat": 56
   },
   {
    "src": "PTT 省錢板",
@@ -74,22 +80,28 @@
    "heat": 47
   },
   {
-   "src": "PTT 省錢板",
-   "title": "[情報] GoShare 騎乘金25",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797415540.A.3F5.html",
-   "heat": 46
-  },
-  {
    "src": "PTT 3C板",
    "title": "[新聞] Sony Xperia 1 VII 用滿一年集體斷電及無限重啟：過保索你 $",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1796999749.A.65B.html",
-   "heat": 37
+   "heat": 38
   },
   {
    "src": "PTT 3C板",
    "title": "[討論] 亞太11",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1797638932.A.9A8.html",
-   "heat": 30
+   "heat": 36
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[心得] 三星 Fold8 重度使用心得",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797745432.A.2B1.html",
+   "heat": 33
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[心得] Oppo Find X10 PM實拍分享",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797558888.A.ACF.html",
+   "heat": 32
   },
   {
    "src": "PTT 3C板",
@@ -105,27 +117,15 @@
   },
   {
    "src": "PTT 3C板",
+   "title": "[新聞] 蘋果遲未修補，研究人員公開iOS沙箱逃逸",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797438502.A.C8F.html",
+   "heat": 28
+  },
+  {
+   "src": "PTT 3C板",
    "title": "Re: [討論] 目前月租型養門號最便宜方案",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1797326616.A.BA7.html",
    "heat": 27
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[新聞] 蘋果遲未修補，研究人員公開iOS沙箱逃逸",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797438502.A.C8F.html",
-   "heat": 27
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[心得] Oppo Find X10 PM實拍分享",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797558888.A.ACF.html",
-   "heat": 26
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[心得] 三星 Fold8 重度使用心得",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797745432.A.2B1.html",
-   "heat": 25
   },
   {
    "src": "PTT 網購板",
@@ -173,7 +173,7 @@
    "src": "PTT 網購板",
    "title": "[閒聊] 買Mercari的一些經驗分享",
    "url": "https://www.ptt.cc/bbs/e-shopping/M.1792553536.A.C38.html",
-   "heat": 10
+   "heat": 11
   },
   {
    "src": "PTT 網購板",
