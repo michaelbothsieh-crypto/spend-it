@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:04:58.915Z",
+ "updated": "2026-12-23T01:58:51.830Z",
  "items": [
   {
    "src": "PTT 省錢板",
@@ -23,12 +23,6 @@
    "src": "PTT 省錢板",
    "title": "[情報] 壽山動物園 扮老虎免費入園",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797610211.A.895.html",
-   "heat": 85
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[問題] 三星S23紅線，還是買S25、26Ultra、蘋果",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797220365.A.9F1.html",
    "heat": 85
   },
   {
@@ -63,38 +57,38 @@
   },
   {
    "src": "PTT 省錢板",
-   "title": "[情報] 蝦皮今天簽到加送5蝦幣",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797784995.A.7F6.html",
-   "heat": 56
+   "title": "[情報] 星巴克 12/22買一送一",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797852472.A.1C5.html",
+   "heat": 61
   },
   {
    "src": "PTT 省錢板",
-   "title": "[情報] 玉山全家ATM跨提存4次送20",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797175422.A.C38.html",
-   "heat": 52
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[新聞] 新機還沒上市就傳「被賜死」！超薄iPhone",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797054333.A.96C.html",
-   "heat": 47
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[新聞] Sony Xperia 1 VII 用滿一年集體斷電及無限重啟：過保索你 $",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1796999749.A.65B.html",
-   "heat": 38
+   "title": "[情報] 蝦皮今天簽到加送5蝦幣",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797784995.A.7F6.html",
+   "heat": 58
   },
   {
    "src": "PTT 3C板",
    "title": "[討論] 亞太11",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1797638932.A.9A8.html",
-   "heat": 36
+   "heat": 37
   },
   {
    "src": "PTT 3C板",
    "title": "[心得] 三星 Fold8 重度使用心得",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1797745432.A.2B1.html",
+   "heat": 35
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[討論] 國外s25+ 昨天又有爆炸案例",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797822668.A.85B.html",
+   "heat": 34
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[方案] 中華降約4G吃到飽",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797823563.A.572.html",
    "heat": 33
   },
   {
@@ -105,15 +99,9 @@
   },
   {
    "src": "PTT 3C板",
-   "title": "[心得]iPhone 17 + S24 Ultra 跨系統熱點分享 慘",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797190263.A.72C.html",
-   "heat": 30
-  },
-  {
-   "src": "PTT 網購板",
-   "title": "[問題] 淘寶配近視眼鏡度數和台灣相同嗎？",
-   "url": "https://www.ptt.cc/bbs/e-shopping/M.1790978646.A.DAD.html",
-   "heat": 29
+   "title": "[問題] 買 pixel 10a or 等 pixel 11a",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797764485.A.D4B.html",
+   "heat": 28
   },
   {
    "src": "PTT 3C板",
@@ -123,38 +111,20 @@
   },
   {
    "src": "PTT 3C板",
-   "title": "Re: [討論] 目前月租型養門號最便宜方案",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797326616.A.BA7.html",
+   "title": "[方案]在脆看見遠傳的299元方案",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797682794.A.666.html",
    "heat": 27
   },
   {
-   "src": "PTT 網購板",
-   "title": "[問題] 拼多多台灣49免運是否取消了",
-   "url": "https://www.ptt.cc/bbs/e-shopping/M.1789525516.A.73C.html",
-   "heat": 24
-  },
-  {
-   "src": "PTT 網購板",
-   "title": "[問題] 淘寶買去牙結石沖牙器算醫療器材嗎？",
-   "url": "https://www.ptt.cc/bbs/e-shopping/M.1789881425.A.C3F.html",
-   "heat": 24
-  },
-  {
-   "src": "PTT 網購板",
-   "title": "[請益] 萬元左右人體工學椅推薦",
-   "url": "https://www.ptt.cc/bbs/e-shopping/M.1788839467.A.6BD.html",
-   "heat": 23
+   "src": "PTT 3C板",
+   "title": "[情報] 中華電信App出現了5G A+ (5G SA)服務",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1797810777.A.5E9.html",
+   "heat": 27
   },
   {
    "src": "PTT 網購板",
    "title": "[閒聊] 網紅團購是不是越來越少了",
    "url": "https://www.ptt.cc/bbs/e-shopping/M.1793643349.A.464.html",
-   "heat": 19
-  },
-  {
-   "src": "PTT 網購板",
-   "title": "[問題] 請問可視鏡頭掏耳棒推薦嗎？",
-   "url": "https://www.ptt.cc/bbs/e-shopping/M.1791619729.A.A7C.html",
    "heat": 19
   },
   {
@@ -180,6 +150,36 @@
    "title": "[問題] 掏寶買藍芽耳機",
    "url": "https://www.ptt.cc/bbs/e-shopping/M.1792554773.A.053.html",
    "heat": 10
+  },
+  {
+   "src": "PTT 網購板",
+   "title": "Re: [心得] 反推國際吹風機EH-NA0J",
+   "url": "https://www.ptt.cc/bbs/e-shopping/M.1792849436.A.493.html",
+   "heat": 9
+  },
+  {
+   "src": "PTT 網購板",
+   "title": "[問題] 請問拼多多未簽收可以退款嗎？",
+   "url": "https://www.ptt.cc/bbs/e-shopping/M.1793980375.A.509.html",
+   "heat": 8
+  },
+  {
+   "src": "PTT 網購板",
+   "title": "[問題] 買日本大型玩偶怎麼避免材積費",
+   "url": "https://www.ptt.cc/bbs/e-shopping/M.1795493656.A.8E4.html",
+   "heat": 8
+  },
+  {
+   "src": "PTT 網購板",
+   "title": "[心得] 戀家小舖永恆天絲床包組品質超雷",
+   "url": "https://www.ptt.cc/bbs/e-shopping/M.1793327882.A.949.html",
+   "heat": 7
+  },
+  {
+   "src": "PTT 網購板",
+   "title": "[問題] iHerb買到被拆封的商品",
+   "url": "https://www.ptt.cc/bbs/e-shopping/M.1791887564.A.2B1.html",
+   "heat": 6
   }
  ]
 }
