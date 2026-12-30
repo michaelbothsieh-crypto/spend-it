@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-29T04:08:29.259Z",
+ "updated": "2026-12-30T02:29:31.330Z",
  "items": [
+  {
+   "src": "PTT 省錢板",
+   "title": "[情報] 蝦皮 資安補償 500蝦幣",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798452807.A.F87.html",
+   "heat": 100
+  },
   {
    "src": "PTT 3C板",
    "title": "[閒聊] MinPtt：開源零廣告跨平台 PTT App",
@@ -9,9 +15,15 @@
   },
   {
    "src": "PTT 省錢板",
-   "title": "[情報] 蝦皮 資安補償 500蝦幣",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798452807.A.F87.html",
-   "heat": 92
+   "title": "[情報] PChome威克士電動起子機26件組 $588",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798509974.A.8B3.html",
+   "heat": 86
+  },
+  {
+   "src": "PTT 省錢板",
+   "title": "[情報] 肯德基：末日漢堡買一送一",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798442511.A.0E2.html",
+   "heat": 84
   },
   {
    "src": "PTT 省錢板",
@@ -27,14 +39,14 @@
   },
   {
    "src": "PTT 省錢板",
-   "title": "[情報] 肯德基：末日漢堡買一送一",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798442511.A.0E2.html",
-   "heat": 70
+   "title": "[情報] 星巴克 12/22買一送一",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797852472.A.1C5.html",
+   "heat": 67
   },
   {
    "src": "PTT 省錢板",
-   "title": "[情報] 星巴克 12/22買一送一",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797852472.A.1C5.html",
+   "title": "[情報] line禮物 32折15（限送好友）",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798478256.A.EBE.html",
    "heat": 66
   },
   {
@@ -53,25 +65,13 @@
    "src": "PTT 省錢板",
    "title": "[情報] LG 27G411A 27吋螢幕 2608元",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797925551.A.426.html",
-   "heat": 48
+   "heat": 49
   },
   {
    "src": "PTT 3C板",
    "title": "Re: [心得] S23綠線維修心得",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1797935596.A.F5F.html",
    "heat": 46
-  },
-  {
-   "src": "PTT 省錢板",
-   "title": "Re: [情報] LINE+3",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798423580.A.C35.html",
-   "heat": 45
-  },
-  {
-   "src": "PTT 省錢板",
-   "title": "[情報] line禮物 32折15（限送好友）",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798478256.A.EBE.html",
-   "heat": 43
   },
   {
    "src": "PTT 3C板",
@@ -83,13 +83,19 @@
    "src": "PTT 3C板",
    "title": "[新聞] 手機用3年還不想換！三星新掌門揭未來",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1798366945.A.045.html",
-   "heat": 31
+   "heat": 32
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[討論] 中華的4G訊號2格 Orz",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798291711.A.196.html",
+   "heat": 27
   },
   {
    "src": "PTT 3C板",
    "title": "[討論] 是時候把「手機擴音魔人」放逐出社交圈了",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1798334160.A.4E3.html",
-   "heat": 28
+   "heat": 27
   },
   {
    "src": "PTT 3C板",
@@ -99,32 +105,26 @@
   },
   {
    "src": "PTT 3C板",
-   "title": "[討論] 中華的4G訊號2格 Orz",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798291711.A.196.html",
+   "title": "[新聞] 小米HyperOS 4更新時程提前！4大新功能與",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798107647.A.543.html",
    "heat": 26
   },
   {
    "src": "PTT 3C板",
-   "title": "[新聞] 小米HyperOS 4更新時程提前！4大新功能與",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798107647.A.543.html",
-   "heat": 25
+   "title": "[心得] X10PM跟X500PM都摸過，最後選哈蘇的理由",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798422916.A.5C7.html",
+   "heat": 21
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[問題] 摺疊機會不會很嬌貴啊",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798465810.A.8BD.html",
+   "heat": 21
   },
   {
    "src": "PTT 網購板",
    "title": "[閒聊] 網紅團購是不是越來越少了",
    "url": "https://www.ptt.cc/bbs/e-shopping/M.1793643349.A.464.html",
-   "heat": 19
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[新聞] 三星 Galaxy S25+ 美國再傳爆炸案例！網",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798073670.A.1B8.html",
-   "heat": 19
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[問題] 行動電源選擇(取代小米33WPro)",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798095076.A.8D0.html",
    "heat": 19
   },
   {
@@ -171,15 +171,15 @@
   },
   {
    "src": "PTT 網購板",
-   "title": "[心得] 戀家小舖永恆天絲床包組品質超雷",
-   "url": "https://www.ptt.cc/bbs/e-shopping/M.1793327882.A.949.html",
+   "title": "[心得] 酷朋現在會分兩箱",
+   "url": "https://www.ptt.cc/bbs/e-shopping/M.1796771366.A.7D7.html",
    "heat": 7
   },
   {
    "src": "PTT 網購板",
-   "title": "[心得] 酷朋現在會分兩箱",
-   "url": "https://www.ptt.cc/bbs/e-shopping/M.1796771366.A.7D7.html",
-   "heat": 6
+   "title": "[心得] 戀家小舖永恆天絲床包組品質超雷",
+   "url": "https://www.ptt.cc/bbs/e-shopping/M.1793327882.A.949.html",
+   "heat": 7
   }
  ]
 }
