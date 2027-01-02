@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:30:10.943Z",
+ "updated": "2027-01-02T02:28:39.617Z",
  "items": [
   {
    "src": "PTT 省錢板",
@@ -45,9 +45,21 @@
   },
   {
    "src": "PTT 省錢板",
+   "title": "[情報] 蝦皮7-11商品卡",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798789491.A.A6C.html",
+   "heat": 55
+  },
+  {
+   "src": "PTT 省錢板",
    "title": "[情報] 新光三越app拿1000點=100元",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798079547.A.ABC.html",
    "heat": 54
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[閒聊] S23 Ultra用戶們…耗電量還好嗎？",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798702651.A.10B.html",
+   "heat": 53
   },
   {
    "src": "PTT 省錢板",
@@ -68,10 +80,10 @@
    "heat": 46
   },
   {
-   "src": "PTT 省錢板",
-   "title": "[情報] 酷澎酪梨油",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798598180.A.3D1.html",
-   "heat": 43
+   "src": "PTT 3C板",
+   "title": "[新聞] 三星Galaxy S27 Ultra手機渲染圖曝光：5",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798555161.A.733.html",
+   "heat": 41
   },
   {
    "src": "PTT 3C板",
@@ -81,38 +93,26 @@
   },
   {
    "src": "PTT 3C板",
-   "title": "[新聞] 三星Galaxy S27 Ultra手機渲染圖曝光：5",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798555161.A.733.html",
-   "heat": 37
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[閒聊] S23 Ultra用戶們…耗電量還好嗎？",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798702651.A.10B.html",
+   "title": "[討論] 徠卡.蔡司.哈蘇.ARRI和手機合作誰最有料",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798635990.A.CB7.html",
    "heat": 36
   },
   {
    "src": "PTT 3C板",
    "title": "[新聞] 手機用3年還不想換！三星新掌門揭未來",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1798366945.A.045.html",
-   "heat": 34
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[討論] 徠卡.蔡司.哈蘇.ARRI和手機合作誰最有料",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798635990.A.CB7.html",
-   "heat": 33
-  },
-  {
-   "src": "PTT 3C板",
-   "title": "[討論] 是時候把「手機擴音魔人」放逐出社交圈了",
-   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798334160.A.4E3.html",
-   "heat": 28
+   "heat": 35
   },
   {
    "src": "PTT 3C板",
    "title": "[新聞] 行動電源12款違規下架　3萬mAh實測竟僅45",
    "url": "https://www.ptt.cc/bbs/MobileComm/M.1798256623.A.474.html",
+   "heat": 30
+  },
+  {
+   "src": "PTT 3C板",
+   "title": "[問題] 摺疊機會不會很嬌貴啊",
+   "url": "https://www.ptt.cc/bbs/MobileComm/M.1798465810.A.8BD.html",
    "heat": 28
   },
   {
